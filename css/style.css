@@ -531,7 +531,7 @@ a:hover {
 
     .pastGamesDiv {
         grid-area: pastGames;
-
+ 
         height: fit-content;
 
         border-style: ridge;
