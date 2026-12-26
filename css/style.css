@@ -32,6 +32,20 @@
     }
 }
 
+.contactBar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 2rem;
+    font-family: "Jupiteroid Regular";
+    font-size: 1.5rem;
+    font-style: normal;
+}
+
+.contactBar a {
+    color: inherit;
+}
+
 #wrapperIndex {
     display: grid;
     min-height: 100vh;
@@ -655,5 +669,35 @@ a:hover {
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
+    }
+}
+
+@media screen and (max-width: 1400px) {
+    .showcaseArticle,
+    .showcaseArticleFlipped {
+        min-height: 0;
+    }
+
+    .showcaseArticleIFrame {
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .showcaseArticleHeading,
+    .showcaseArticleParagraph {
+        padding-right: 0;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .showcaseDiv,
+    .pastGamesDiv {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .pDescription {
+        font-size: 1.5rem;
+        padding-top: 3rem;
     }
 }

@@ -5,21 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="css/style.css">
   <title>sogagette</title>
+
+  <meta name="description" content="Physics student and Roblox developer specializing in simulation, vehicle physics and server-authoritative gameplay.">
+  <meta property="og:title" content="sogagette">
+  <meta property="og:description" content="Physics student and Roblox developer specializing in simulation, vehicle physics and server-authoritative gameplay.">
+  <meta property="og:image" content="https://sogagette.github.io/img/milkyWay.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sogagette.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FF8BEF">
 </head>
 <body>
   <div id="wrapperIndex">
-    <header class="titleHeader_index">
+   <header class="titleHeader_index">
+      <address class="contactBar tintable glow fadeIn">
+        <a href="https://github.com/sogagette" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.roblox.com/users/5322389069/profile" target="_blank" rel="noopener">Roblox</a>
+        <span>Discord: sogagette</span>
+      </address>
       <h1 class="glow tintable h1Title"><span class="autoTypeGreeting"></span></h1>
     </header>
 
-
-
     <main class="paragraphMain">
       <p class="tintable fadeIn pDescription">
-        I am 20 years old, majoring in physics at the University of Gothenburg, Sweden. 
+        I am majoring in physics at the University of Gothenburg, Sweden. During my time developing Roblox games I have scripted systems, built interfaces, and created graphical assets for games that accumulated half a million visits and generated thousands of USD.
         <br><br> I have over three years of experience developing software such as scientific algorithms, data analysis programs and videogames. I am proficient in languages such as Lua, Python, Ruby, and MATLAB.
-        <br><br> During my time developing Roblox games I have scripted systems, built interfaces, and created graphical assets for games that accumulated half a million visits and generated thousands of USD.
-        <br><br> I face major mathematical challenges in scripting head on to come up with efficient solutions for complex simulation problems such as collision detection and vehicle physics, as well as the networking challenges that come with it.
+        <br><br> I specialize in solving mathematical simulation problems such as collision detection as well as vehicle physics and other CFrame based movement systems. I build everything with a server-authoritative architecture, giving robust and secure results. 
       </p>
     </main>
     <aside class="imageAsideL"></aside>
@@ -30,21 +42,21 @@
 
       <article class="showcaseArticle">
         <iframe class="showcaseArticleMedia showcaseArticleIFrame tintable" src="https://drive.google.com/file/d/1cLLKUJJDPDxispxHftZ8mAdqRyIMQE6z/preview"></iframe>
-        <a class="showcaseArticleHeading tintable glow">[LUAU] Semi-newtonian flight simulator with client-sided prediction and server reconciliation</a>
+        <a href="https://www.roblox.com/games/125154321710972/raspberry-blueshift" class="showcaseArticleHeading tintable glow">[LUAU] Semi-newtonian flight simulator with client-sided prediction and server reconciliation <image class="emoji" src="img/robloxLink.png"></image></a>
         <p class="showcaseArticleParagraph tintable">A system of scripts consisting of over 10 modules used in my spaceflight simulator Raspberry Blueshift. 
           <br><br>  Client reads user input and predicts the spaceship's movement, and the server receives the same inputs through a deliberate input buffering system. Ship state (position, velocity etc.) is stepped forward by the same flight model on both server and client side.
-          <br><br>  Server-side and client-side states naturally converge as they both use the same physics module (also written by me), but they drift apart over time due to floating point error. This is mitigated by making small, smooth corrections on the client side, listening to the server as the only authority.
+          <br><br>  Server-side and client-side states naturally converge as they both use the same physics module (also written by me). Any drift is mitigated by making small, smooth corrections on the client side, listening to the server as the only authority.
         <br><br> This leads to very smooth gameplay for the local player, while the server's authority over client ensures consistent PvP and guards against exploiters.</p>
       </article>
       <article class="showcaseArticleFlipped">
         <img class="showcaseArticleMedia tintable" src="/img/milkyWay.png" alt="A scatter plot featuring hydrogen clouds overlaid on a render of the Milky Way galaxy." controls></img>
         <a class="showcaseArticleHeading tintable glow" target="_blank" href="https://github.com/sogagette/Hydrogen-line-mapping-algorithm">[PYTHON] Astronomical algorithm for detecting hydrogen gas clouds in the Milky Way galaxy <image class="emoji" src="img/githubIcon.svg"></image></a>
         <p class="showcaseArticleParagraph tintable">An algorithm written in Python used to analyze astronomical data of interstellar hydrogen clouds collected with a radio telescope.
-          <br><br>  I wrote it for a project in which I used a radio telescope to look at emissions of radio waves of wavelength 21cm, which originate from large clouds of neutral hydrogen in deep space, billions upon billions of kilometers away from planet earth.
-          <br><br>  The algorithm iterates through a series of DSV files and systematically detects points of interest in intensity, each representing a cloud. Using the doppler effect we can obtain their velocity relative to us. Using the milky way's rotational curve we can then use basic trigonometry to determine the clouds' locations in cartesian coordinates which can in turn be plotted as seen in the image (each red dot represents a cloud scaled by its intensity).
-          <br><br>  The plot with red dots is overlayed on top of NASA's artistic rendition of the Milky Way galaxy grounded in similar radio-astronomical experiments. Hydrogen clouds are where stars are born, meaning that their locations corresponds to the brightest parts of the galaxy. The spiral shape in the plot is evident.
+          <br><br>  I wrote it for a project in which I used a radio telescope to look at emissions of radio waves of wavelength 21cm, which originate from large clouds of neutral hydrogen in deep space, thousands of lightyears away from planet earth.
+          <br><br>  The algorithm iterates through a series of DSV files and systematically detects points of interest in intensity, each representing a cloud. Using the Doppler effect we can obtain their velocity relative to us. Using the Milky Way's rotation curve we can then use basic trigonometry to determine the clouds' locations in cartesian coordinates which can in turn be plotted as seen in the image (each red dot represents a cloud scaled by its intensity).
+          <br><br>  The plot with red dots is overlaid on top of NASA's artistic rendition of the Milky Way galaxy grounded mostly in infrared data from the Spitzer telescope as well as radio data similar to mine. These clouds of neutral hydrogen are concentrated on the galaxy's spiral arms, and hints of that structure are visible in the plot.
           <br><br>  [NOTE]
-          <br>  The left part of the galaxy is uncharted. This is due to my own personal geographical location; the portion of the sky visible from Sweden does not include those blank parts of the galaxy in September, making it impossible to collect data from galactic longitudes 240-360 at the time of the experiment.
+          <br>  The left part of the galaxy is empty in my plot. This is because most of galactic longitudes 240-360 never rises above the horizon in Sweden, so I couldn't collect data there.
         </p>
       </article>
     </div>
@@ -61,7 +73,7 @@
       <p class="pastGamesArticleParagraph tintable">A social hangout game that used the Spotify API to display your listening activity in-game, which had over twenty thousand community members at its peak. I scripted several front-end aspects and was responsible for the game's UX and most graphical elements. After a few months of being online, Roblox's chat update hurt the game's social aspects immensely and it ended up shutting down.</p>
     </article>
     <article class="pastGamesArticle" data-media='[{"path":"https://drive.google.com/file/d/1G5DV21XnELxmSM2IDpiQVdxtn2_sFcl0/view?usp=drive_link","caption":"nil"}, {"path":"img/pegoBuilding.png","caption":"nil"}]'>
-      <a class="pastGamesArticleHeading tintable glow">Project E.G.O.</a>
+      <a id="ref1" class="pastGamesArticleHeading tintable glow">Project E.G.O.</a>
       <div class="pastGamesArticleMedia tintable"><button class="mediaLeftButton"><img class="mediaButtonImage" src="/img/leftArrow.svg" alt=""></button><div class="mediaContainer"></div><button class="mediaRightButton"><img class="mediaButtonImage" src="/img/rightArrow.svg" alt=""></button></div>
       <p class="pastGamesArticleParagraph tintable">An upcoming PvP-focused branching story RPG with high skill combat, based on the world of Project Moon. My responsibilities involve UI and story direction and writing, as well as front-end and back-end code for systems like combat and movement.</p>
     </article>
@@ -96,7 +108,7 @@
   </script>
     <script>
     var typed = new Typed(".autoTypePastGamesHeading", {
-    strings: ["past games"],
+    strings: ["games"],
     typeSpeed: 70,
     loop: false,
     })
